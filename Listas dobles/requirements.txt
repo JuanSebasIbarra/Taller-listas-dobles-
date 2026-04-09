@@ -1,0 +1,5 @@
+dependencias a instalar para su funcionamiento
+
+Flask==3.0.3
+streamlit==1.44.1
+pandas==2.2.2
